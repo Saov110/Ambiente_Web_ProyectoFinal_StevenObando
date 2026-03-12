@@ -1,0 +1,10 @@
+.banner {
+  display: flex;              
+  align-items: center;        
+  gap: 20px;                  
+}
+
+.banner img {
+  width: 50%;                 
+  height: auto;
+}
